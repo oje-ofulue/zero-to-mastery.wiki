@@ -1,0 +1,6 @@
+- git clone (insert URL thing from github)
+- git status
+- git add
+- git commit
+- git push
+- git log
