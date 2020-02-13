@@ -5,3 +5,5 @@
 - git push
 - git log
 - git reset
+
+- cd .. go back one level (e.g. css --> zero-to-mastery)
